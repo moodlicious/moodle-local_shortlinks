@@ -54,7 +54,7 @@ class api {
         $api = \core\di::get(\core\shortlink::class);
         $db = \core\di::get(\moodle_database::class);
 
-        [$minlength, $maxlength] = static::TYPE_TO_LENGTH[$type->value];
+        [$minlength, $maxlength] = self::TYPE_TO_LENGTH[$type->value];
         $unguessablecode = $type === type::UNGUESSABLE ? link::generate_unguessable_code() : null;
 
         $transaction = $db->start_delegated_transaction();

@@ -124,9 +124,9 @@ class links extends system_report {
                 attributes: [
                     'class' => 'text-danger',
                     'data-modal' => 'confirmation',
-                    'data-modal-title-str' => json_encode(['shortlink:delete:title', 'local_shortlinks']),
-                    'data-modal-content-str' => json_encode(['shortlink:delete:content', 'local_shortlinks']),
-                    'data-modal-yes-button-str' => json_encode(['shortlink:delete:yes', 'local_shortlinks']),
+                    'data-modal-title-str' => json_encode(['shortlink:delete:title', 'local_shortlinks']) ?: '',
+                    'data-modal-content-str' => json_encode(['shortlink:delete:content', 'local_shortlinks']) ?: '',
+                    'data-modal-yes-button-str' => json_encode(['shortlink:delete:yes', 'local_shortlinks']) ?: '',
                     'data-modal-destination' => ':deleteurl',
                 ],
                 title: new lang_string('delete'),
